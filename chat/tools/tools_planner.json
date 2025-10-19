@@ -1,0 +1,21 @@
+[
+    {
+        "type": "function",
+        "name": "get_financial_status",
+        "description": "Retrieve the user's financial status information including his indexes",
+        "strict": true,
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "user_id": {
+              "type": "string",
+              "description": "Unique identifier for the user"
+            }
+          },
+          "required": [
+            "user_id"
+          ],
+          "additionalProperties": false
+        }
+      }
+]

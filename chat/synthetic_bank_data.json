@@ -1,0 +1,364 @@
+{
+  "accounts": {
+    "1": {
+      "id": 1,
+      "product_id": 1,
+      "user_id": 1,
+      "balance": 125000.75,
+      "currency": "kzt",
+      "status": "active"
+    },
+    "2": {
+      "id": 2,
+      "product_id": 1,
+      "user_id": 2,
+      "balance": 45000.00,
+      "currency": "kzt",
+      "status": "active"
+    },
+    "3": {
+      "id": 3,
+      "product_id": 1,
+      "user_id": 3,
+      "balance": 78500.25,
+      "currency": "kzt",
+      "status": "active"
+    }
+  },
+  "users": {
+    "1": {
+      "id": 1,
+      "first_name": "Aidan",
+      "last_name": "Nurlan",
+      "email": "aidan.nurlan@email.com",
+      "phone": "+7 777 123 4567",
+      "created_at": "2023-01-15T10:30:00Z"
+    }
+  },
+  "categories": {
+    "1": {
+      "id": 1,
+      "name": "Salary",
+      "description": "Monthly salary and income"
+    },
+    "2": {
+      "id": 2,
+      "name": "Rent",
+      "description": "Housing and rent payments"
+    },
+    "3": {
+      "id": 3,
+      "name": "Groceries",
+      "description": "Food and grocery expenses"
+    },
+    "4": {
+      "id": 4,
+      "name": "Entertainment",
+      "description": "Movies, dining, leisure activities"
+    },
+    "5": {
+      "id": 5,
+      "name": "Shopping",
+      "description": "Clothing, electronics, general shopping"
+    },
+    "6": {
+      "id": 6,
+      "name": "Utilities",
+      "description": "Electricity, water, gas, internet"
+    },
+    "7": {
+      "id": 7,
+      "name": "Transport",
+      "description": "Fuel, public transport, vehicle expenses"
+    },
+    "8": {
+      "id": 8,
+      "name": "Health",
+      "description": "Medical expenses and healthcare"
+    },
+    "9": {
+      "id": 9,
+      "name": "Transfers",
+      "description": "Money transfers between accounts"
+    },
+    "10": {
+      "id": 10,
+      "name": "Deposits",
+      "description": "Cash deposits"
+    },
+    "11": {
+      "id": 11,
+      "name": "Withdrawals",
+      "description": "Cash withdrawals"
+    }
+  },
+  "transactions": [
+    {
+      "transaction_id": "tx_2024_001",
+      "date": "2024-10-01T08:00:00Z",
+      "description": "Monthly salary",
+      "amount": 450000.0,
+      "category_id": 1,
+      "account_from_id": 0,
+      "account_to_id": 1
+    },
+    {
+      "transaction_id": "tx_2024_002",
+      "date": "2024-10-02T14:30:00Z",
+      "description": "Rent payment",
+      "amount": -120000.0,
+      "category_id": 2,
+      "account_from_id": 1,
+      "account_to_id": 0
+    },
+    {
+      "transaction_id": "tx_2024_003",
+      "date": "2024-10-03T17:45:00Z",
+      "description": "Grocery shopping at Magnum",
+      "amount": -25000.0,
+      "category_id": 3,
+      "account_from_id": 1,
+      "account_to_id": 0
+    },
+    {
+      "transaction_id": "tx_2024_004",
+      "date": "2024-10-04T20:15:00Z",
+      "description": "Dinner at restaurant",
+      "amount": -15000.0,
+      "category_id": 4,
+      "account_from_id": 1,
+      "account_to_id": 0
+    },
+    {
+      "transaction_id": "tx_2024_005",
+      "date": "2024-10-05T12:00:00Z",
+      "description": "New shirt purchase",
+      "amount": -8500.0,
+      "category_id": 5,
+      "account_from_id": 1,
+      "account_to_id": 0
+    },
+    {
+      "transaction_id": "tx_2024_006",
+      "date": "2024-10-06T09:30:00Z",
+      "description": "Electricity bill",
+      "amount": -12000.0,
+      "category_id": 6,
+      "account_from_id": 1,
+      "account_to_id": 0
+    },
+    {
+      "transaction_id": "tx_2024_007",
+      "date": "2024-10-07T16:20:00Z",
+      "description": "Bus card top-up",
+      "amount": -5000.0,
+      "category_id": 7,
+      "account_from_id": 1,
+      "account_to_id": 0
+    },
+    {
+      "transaction_id": "tx_2024_008",
+      "date": "2024-10-08T11:10:00Z",
+      "description": "Doctor consultation",
+      "amount": -18000.0,
+      "category_id": 8,
+      "account_from_id": 1,
+      "account_to_id": 0
+    },
+    {
+      "transaction_id": "tx_2024_009",
+      "date": "2024-10-09T14:00:00Z",
+      "description": "Transfer to savings account",
+      "amount": -50000.0,
+      "category_id": 9,
+      "account_from_id": 1,
+      "account_to_id": 2
+    },
+    {
+      "transaction_id": "tx_2024_010",
+      "date": "2024-10-10T10:45:00Z",
+      "description": "ATM cash deposit",
+      "amount": 25000.0,
+      "category_id": 10,
+      "account_from_id": 0,
+      "account_to_id": 1
+    },
+    {
+      "transaction_id": "tx_2024_011",
+      "date": "2024-10-11T15:30:00Z",
+      "description": "Weekly groceries at Ramstore",
+      "amount": -22000.0,
+      "category_id": 3,
+      "account_from_id": 1,
+      "account_to_id": 0
+    },
+    {
+      "transaction_id": "tx_2024_012",
+      "date": "2024-10-12T19:00:00Z",
+      "description": "Movie tickets and popcorn",
+      "amount": -6500.0,
+      "category_id": 4,
+      "account_from_id": 1,
+      "account_to_id": 0
+    },
+    {
+      "transaction_id": "tx_2024_013",
+      "date": "2024-10-13T13:15:00Z",
+      "description": "Coffee and lunch",
+      "amount": -4500.0,
+      "category_id": 4,
+      "account_from_id": 1,
+      "account_to_id": 0
+    },
+    {
+      "transaction_id": "tx_2024_014",
+      "date": "2024-10-14T08:45:00Z",
+      "description": "Gas station fuel",
+      "amount": -15000.0,
+      "category_id": 7,
+      "account_from_id": 1,
+      "account_to_id": 0
+    },
+    {
+      "transaction_id": "tx_2024_015",
+      "date": "2024-10-15T16:30:00Z",
+      "description": "Online shopping - electronics",
+      "amount": -35000.0,
+      "category_id": 5,
+      "account_from_id": 1,
+      "account_to_id": 0
+    },
+    {
+      "transaction_id": "tx_2024_016",
+      "date": "2024-10-16T11:00:00Z",
+      "description": "Internet bill payment",
+      "amount": -8000.0,
+      "category_id": 6,
+      "account_from_id": 1,
+      "account_to_id": 0
+    },
+    {
+      "transaction_id": "tx_2024_017",
+      "date": "2024-10-17T14:20:00Z",
+      "description": "Pharmacy - medications",
+      "amount": -7500.0,
+      "category_id": 8,
+      "account_from_id": 1,
+      "account_to_id": 0
+    },
+    {
+      "transaction_id": "tx_2024_018",
+      "date": "2024-10-18T18:00:00Z",
+      "description": "Friday dinner with friends",
+      "amount": -12000.0,
+      "category_id": 4,
+      "account_from_id": 1,
+      "account_to_id": 0
+    },
+    {
+      "transaction_id": "tx_2024_019",
+      "date": "2024-10-19T09:30:00Z",
+      "description": "Weekend groceries",
+      "amount": -18000.0,
+      "category_id": 3,
+      "account_from_id": 1,
+      "account_to_id": 0
+    }
+  ],
+  "budgets": [
+    {
+      "account_id": 1,
+      "period": "2024-10",
+      "categories": [
+        {
+          "category_id": 2,
+          "limit_kzt": 130000.0
+        },
+        {
+          "category_id": 3,
+          "limit_kzt": 80000.0
+        },
+        {
+          "category_id": 4,
+          "limit_kzt": 50000.0
+        },
+        {
+          "category_id": 5,
+          "limit_kzt": 60000.0
+        },
+        {
+          "category_id": 6,
+          "limit_kzt": 25000.0
+        },
+        {
+          "category_id": 7,
+          "limit_kzt": 30000.0
+        },
+        {
+          "category_id": 8,
+          "limit_kzt": 40000.0
+        }
+      ]
+    }
+  ],
+  "goals": [
+    {
+      "account_id": 1,
+      "name": "Emergency Fund",
+      "target_amount_kzt": 500000.0,
+      "current_progress_kzt": 125000.0,
+      "target_date": "2025-06-01T00:00:00Z"
+    },
+    {
+      "account_id": 1,
+      "name": "Vacation Fund",
+      "target_amount_kzt": 200000.0,
+      "current_progress_kzt": 45000.0,
+      "target_date": "2025-03-15T00:00:00Z"
+    },
+    {
+      "account_id": 1,
+      "name": "New Car Fund",
+      "target_amount_kzt": 3000000.0,
+      "current_progress_kzt": 150000.0,
+      "target_date": "2026-01-01T00:00:00Z"
+    }
+  ],
+  "recurring_payments": [
+    {
+      "id": "rp_001",
+      "account_id": 1,
+      "payee": "Landlord",
+      "amount": 120000.0,
+      "frequency": "monthly",
+      "next_run": "2024-11-01T00:00:00Z"
+    },
+    {
+      "id": "rp_002",
+      "account_id": 1,
+      "payee": "Gym Membership",
+      "amount": 15000.0,
+      "frequency": "monthly",
+      "next_run": "2024-11-05T00:00:00Z"
+    }
+  ],
+  "account_settings": {
+    "1": {
+      "overdraft_protection": true,
+      "monthly_savings_target": 100000.0,
+      "spending_alerts": true,
+      "alert_threshold": 50000.0
+    }
+  },
+  "financial_health": {
+    "1": {
+      "debt": -5050,
+      "savings": 10000,
+      "monthly_savings": 5000,
+      "impulse_purchase_index": 15.2,
+      "savings_consistency_index": 0.85,
+      "essential_lifestyle_ratio": 1.45,
+      "financial_wellness_index": 72.3
+    }
+  }
+}

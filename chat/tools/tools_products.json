@@ -1,0 +1,58 @@
+[
+    {
+        "type": "function",
+        "name": "get_bank_products",
+        "description": "Retrieves a list of all available bank products. Returns a list of Product objects with ID, name, type ID, description, and attributes.",
+        "parameters": {
+            "type": "object",
+            "properties": {},
+            "required": [],
+            "additionalProperties": false
+        },
+        "strict": true
+    },
+    {
+        "type": "function",
+        "name": "create_bank_product",
+        "description": "Creates a new bank account for a user based on a specific product ID. Returns the newly created Account object with ID, product ID, user ID, balance, currency, and status.",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "user_id": {
+                    "type": "integer",
+                    "description": "The ID of the user for whom the product is being created."
+                },
+                "product_id": {
+                    "type": "integer",
+                    "description": "The ID of the bank product to create (e.g., Savings, Checking)."
+                }
+            },
+            "required": [
+                "user_id",
+                "product_id"
+            ],
+            "additionalProperties": false
+        },
+        "strict": true
+    },
+    {
+        "type": "function",
+        "name": "get_user_bank_products",
+        "description": "Retrieves the specific bank products a user currently has. Returns a list of Product objects the user is subscribed to.",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "user_id": {
+                    "type": "integer",
+                    "description": "The ID of the user whose products are being retrieved."
+                }
+            },
+            "required": [
+                "user_id"
+            ],
+            "additionalProperties": false
+        },
+        "strict": true
+    }
+]
+

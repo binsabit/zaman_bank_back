@@ -1,0 +1,42 @@
+[
+    {
+        "id": 101,
+        "name": "Накопительный Плюс",
+        "product_type_id": 1,
+        "description": "Сберегательный счет с повышенной ставкой для крупных сумм.",
+        "attributes": {
+            "min_balance": 50000,
+            "interest_rate": 0.08
+        }
+    },
+    {
+        "id": 102,
+        "name": "Премиум Кредит",
+        "product_type_id": 2,
+        "description": "Кредитная карта с лимитом до 500,000 и грейс-периодом 60 дней.",
+        "attributes": {
+            "max_amount": 500000,
+            "annual_fee": 1990
+        }
+    },
+    {
+        "id": 104,
+        "name": "Депозит 'Комфорт'",
+        "product_type_id": 4,
+        "description": "Срочный вклад с возможностью пополнения в первые 3 месяца.",
+        "attributes": {
+            "duration_months": 12,
+            "is_renewable": true
+        }
+    },
+       {
+        "id": 104,
+        "name": "Депозит 'Авангард'",
+        "product_type_id": 4,
+        "description": "Срочный вклад с возможностью пополнения в первые 6 месяца.",
+        "attributes": {
+            "duration_months": 12,
+            "is_renewable": true
+        }
+    }
+]

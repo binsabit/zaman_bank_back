@@ -1,0 +1,314 @@
+[
+  {
+    "type": "function",
+    "name": "get_account_balance",
+    "description": "Retrieve the current balance for account ID 1 (user's main account).",
+    "strict": true,
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "account_id": {
+          "type": "string",
+          "description": "Account identifier - always use '1' for the user's account."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "account_id"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "transfer_funds",
+    "description": "Transfer money from user's account (ID 1) to another account (random ID 2-10 if not specified). Always confirm with user before execution.",
+    "strict": false,
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "amount": {
+          "type": "number",
+          "description": "Transfer amount in KZT."
+        },
+        "memo": {
+          "type": "string",
+          "description": "Optional memo or purpose of transfer."
+        },
+        "to_account_id": {
+          "type": "integer",
+          "description": "Destination account ID (2-10). If not provided, will be randomly selected."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "amount"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "deposit_money",
+    "description": "Deposit money into user's account (ID 1).",
+    "strict": false,
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "amount": {
+          "type": "number",
+          "description": "Deposit amount in KZT."
+        },
+        "description": {
+          "type": "string",
+          "description": "Description of the deposit."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "amount"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "withdraw_money",
+    "description": "Withdraw money from user's account (ID 1).",
+    "strict": false,
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "amount": {
+          "type": "number",
+          "description": "Withdrawal amount in KZT."
+        },
+        "description": {
+          "type": "string",
+          "description": "Description of the withdrawal."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "amount"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "get_account_statement",
+    "description": "Get detailed account statement with transaction history for user's account (ID 1).",
+    "strict": false,
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "days": {
+          "type": "integer",
+          "description": "Number of days to include in statement (default 30)."
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "type": "function",
+    "name": "pay_bill",
+    "description": "Pay a bill from user's account (ID 1).",
+    "strict": true,
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "payee": {
+          "type": "string",
+          "description": "Name of the payee or company."
+        },
+        "amount": {
+          "type": "number",
+          "description": "Bill amount in KZT."
+        },
+        "due_date": {
+          "type": "string",
+          "description": "Due date of the bill."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "payee",
+        "amount",
+        "due_date"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "setup_recurring_payment",
+    "description": "Set up a recurring payment from user's account (ID 1).",
+    "strict": true,
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "payee": {
+          "type": "string",
+          "description": "Name of the payee."
+        },
+        "amount": {
+          "type": "number",
+          "description": "Recurring payment amount in KZT."
+        },
+        "frequency": {
+          "type": "string",
+          "enum": ["daily", "weekly", "biweekly", "monthly", "quarterly"],
+          "description": "Payment frequency."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "payee",
+        "amount",
+        "frequency"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "analyze_spending",
+    "description": "Analyze spending patterns for user's account (ID 1).",
+    "strict": true,
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "period": {
+          "type": "string",
+          "description": "Analysis period: '7d', '30d', '90d' or 'YYYY-MM' format."
+        }
+      },
+      "additionalProperties": false,
+      "required": []
+    }
+  },
+  {
+    "type": "function",
+    "name": "check_account_health",
+    "description": "Check financial health metrics for user's account (ID 1).",
+    "strict": true,
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "days": {
+          "type": "integer",
+          "description": "Number of days to analyze (default 90)."
+        }
+      },
+      "additionalProperties": false,
+      "required": []
+    }
+  },
+  {
+    "type": "function",
+    "name": "set_spending_limit",
+    "description": "Set spending limit for a category for user's account (ID 1).",
+    "strict": true,
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "category_id": {
+          "type": "integer",
+          "description": "Category ID for the spending limit."
+        },
+        "limit_amount": {
+          "type": "number",
+          "description": "Spending limit amount in KZT."
+        },
+        "period": {
+          "type": "string",
+          "description": "Period for the limit (default 'monthly')."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "category_id",
+        "limit_amount"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "check_spending_against_budget",
+    "description": "Check current spending against budget limits for user's account (ID 1).",
+    "strict": true,
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "category_id": {
+          "type": "integer",
+          "description": "Category ID to check against budget."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "category_id"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "create_savings_goal",
+    "description": "Create a new savings goal for user's account (ID 1).",
+    "strict": true,
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "goal_name": {
+          "type": "string",
+          "description": "Name of the savings goal."
+        },
+        "target_amount": {
+          "type": "number",
+          "description": "Target amount in KZT."
+        },
+        "target_date": {
+          "type": "string",
+          "description": "Target date in ISO format (optional)."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "goal_name",
+        "target_amount"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "get_available_categories",
+    "description": "Get list of available spending categories with their IDs and descriptions.",
+    "strict": true,
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false,
+      "required": []
+    }
+  },
+  {
+    "type": "function",
+    "name": "update_savings_goal_progress",
+    "description": "Update progress on an existing savings goal for user's account (ID 1).",
+    "strict": true,
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "goal_name": {
+          "type": "string",
+          "description": "Name of the savings goal to update."
+        },
+        "progress_amount": {
+          "type": "number",
+          "description": "Current progress amount in KZT."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "goal_name",
+        "progress_amount"
+      ]
+    }
+  }
+]
